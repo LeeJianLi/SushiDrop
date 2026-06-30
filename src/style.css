@@ -1,0 +1,15 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0c0d18;
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
+
+/* Full-viewport block; Phaser's Scale.CENTER_BOTH centers the canvas inside it.
+   (Don't also flex-center here — the two fight and the canvas ends up off-centre.) */
+#game {
+  width: 100vw;
+  height: 100vh;
+}
